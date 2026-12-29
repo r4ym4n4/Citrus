@@ -1,0 +1,6 @@
+# Keep dependency lifecycle scripts off; the locked optional esbuild binaries
+# provide the test runner on supported platforms.
+packages:
+  - "."
+allowBuilds:
+  esbuild: false

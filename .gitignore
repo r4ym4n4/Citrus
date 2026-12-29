@@ -1,0 +1,39 @@
+# Dependencies / generated files
+node_modules/
+.pnpm-store/
+.expo/
+android/
+ios/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+.cache/
+coverage/
+# Secrets, accounts, local configuration and signing materials
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+credentials.json
+google-services.json
+GoogleService-Info.plist
+*.sqlite
+*.sqlite3
+*.db
+*.apk
+*.aab
+# Local logs / IDE / OS
+*.log
+logs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
